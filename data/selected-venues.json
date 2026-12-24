@@ -1,0 +1,22 @@
+{
+  "_comment": "The 10 venues picked manually from the LCSD feed (see scripts/analyse-venues.js). Names must match EN_VENUE in the activity feed and NameEN in the Sports Centres GeoJSON exactly.",
+  "selectionCriteria": [
+    "Each venue hosts at least 3 activities; the smallest pick has 15.",
+    "Ten different districts so the area filter is meaningful.",
+    "Spread over Hong Kong Island, Kowloon and the New Territories (including Lantau) so distance sorting and the distance filter give clearly different results.",
+    "Every pick has a different number of activities, so sorting by event count is unambiguous.",
+    "Half of the picks have opening hours, phone and email in the GeoJSON, so venue pages show both complete and partial records."
+  ],
+  "venues": [
+    "Sheung Wan Sports Centre",
+    "Ap Lei Chau Sports Centre",
+    "Siu Sai Wan Sports Centre",
+    "Kwun Chung Sports Centre",
+    "Chuk Yuen Sports Centre",
+    "Che Kung Temple Sports Centre",
+    "Hong Kong Velodrome",
+    "Tai Po Hui Sports Centre",
+    "Siu Lun Sports Centre",
+    "Tung Chung Man Tung Road Sports Centre"
+  ]
+}

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Courtline mark, a one-leg orienteering course -->
+  <rect width="64" height="64" rx="12" fill="#6b2ab0"/>
+  <path d="M10 50 25 24 40 50Z" fill="none" stroke="#fff" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M31 27 43 20" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="47" cy="17" r="10.5" fill="none" stroke="#fff" stroke-width="5"/>
+</svg>

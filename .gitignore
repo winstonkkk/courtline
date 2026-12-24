@@ -1,0 +1,7 @@
+node_modules/
+client/dist/
+.env
+*.log
+tests/e2e/shots/
+.vs/
+.DS_Store

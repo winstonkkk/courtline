@@ -1,0 +1,158 @@
+/*
+ * client/src/styles/tokens.css
+ * Design tokens for "Courtline", drawn from an orienteering map: white
+ * runnable ground, contour-brown hairlines, water blue, and course purple,
+ * which is kept for the start triangle, the controls, the chosen leg, the
+ * primary action and the current selection. Dark mode ("night map") is its own
+ * set of steps, not an automatic inversion.
+ * Token names are kept from the first version so every component reads them.
+ */
+
+:root {
+  color-scheme: light;
+
+  /* Ground and layers */
+  --bg: #ffffff;
+  --surface: #ffffff;
+  --surface-2: #f8f5f1;
+  --surface-3: #f1ebe3;
+  --overlay: rgba(29, 26, 36, 0.45);
+
+  /* Text */
+  --ink: #1d1a24;
+  --ink-2: #4a4352;
+  --ink-3: #6f6358;
+  --ink-inverse: #ffffff;
+
+  /* Contour hairlines */
+  --line: #ebe3d8;
+  --line-strong: #d2c3b2;
+
+  /* Course purple: selection, primary actions, the active leg */
+  --court: #6b2ab0;
+  --court-hover: #571f93;
+  --court-soft: #efe6fa;
+  --court-softer: #f7f2fd;
+  --on-court: #ffffff;
+  --court-panel: #261a35;
+  --volt: #6b2ab0;
+  --volt-soft: #efe6fa;
+  --on-volt: #ffffff;
+
+  /* Map inks */
+  --contour: #a0612b;
+  --contour-soft: #f4eadf;
+  --water: #2c6aa0;
+  --water-soft: #e7f0f8;
+
+  /* Status (always paired with an icon or a word) */
+  --danger: #b3261e;
+  --danger-soft: #fbe7e5;
+  --warn: #8a5300;
+  --warn-soft: #fbefd9;
+  --ok: #2c6aa0;
+  --ok-soft: #e7f0f8;
+
+  /* Sequential ramp (timetable heat map): one hue, light to dark */
+  --heat-0: #f6f2fb;
+  --heat-1: #e6d9f6;
+  --heat-2: #cdb4ec;
+  --heat-3: #ae87dd;
+  --heat-4: #8c5bc9;
+  --heat-5: #6b2ab0;
+  --heat-6: #4a1680;
+
+  /* Type: one workhorse family; hierarchy from size and weight, never width */
+  --font-sans: 'Hanken Grotesk', 'Noto Sans TC', 'PingFang HK', 'Microsoft JhengHei', system-ui, sans-serif;
+  --font-display: var(--font-sans);
+  --fs-xs: 0.75rem;
+  --fs-sm: 0.84375rem;
+  --fs-md: 0.9375rem;
+  --fs-base: 1rem;
+  --fs-lg: 1.125rem;
+  --fs-xl: 1.3125rem;
+  --fs-2xl: 1.625rem;
+  --fs-3xl: 2rem;
+  --fs-4xl: 2.5rem;
+  --fs-5xl: 3.25rem;
+
+  /* Space (4px grid) */
+  --s-1: 4px;
+  --s-2: 8px;
+  --s-3: 12px;
+  --s-4: 16px;
+  --s-5: 20px;
+  --s-6: 24px;
+  --s-8: 32px;
+  --s-10: 40px;
+  --s-12: 48px;
+  --s-16: 64px;
+
+  /* Shape: square-cut like a printed map; only true circles are round */
+  --r-xs: 2px;
+  --r-sm: 3px;
+  --r-md: 4px;
+  --r-lg: 4px;
+  --r-pill: 999px;
+
+  /* Depth: only things that float get a shadow */
+  --shadow-float: 0 14px 34px -14px rgba(29, 26, 36, 0.38), 0 2px 6px rgba(29, 26, 36, 0.08);
+  --shadow-card: none;
+
+  /* Layout */
+  --header-h: 64px;
+  --content-max: 1440px;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --focus: 0 0 0 2px var(--surface), 0 0 0 4px var(--court);
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+
+  --bg: #141118;
+  --surface: #19161f;
+  --surface-2: #201b27;
+  --surface-3: #29232f;
+  --overlay: rgba(0, 0, 0, 0.6);
+
+  --ink: #eee9f4;
+  --ink-2: #c0b6ca;
+  --ink-3: #a3978c;
+  --ink-inverse: #141118;
+
+  --line: #2c2634;
+  --line-strong: #433a4c;
+
+  --court: #b98ef1;
+  --court-hover: #cba8f5;
+  --court-soft: #30244a;
+  --court-softer: #241c33;
+  --on-court: #1a1022;
+  --court-panel: #0f0c13;
+  --volt: #b98ef1;
+  --volt-soft: #30244a;
+  --on-volt: #1a1022;
+
+  --contour: #cf9a62;
+  --contour-soft: #2e241b;
+  --water: #84b8e6;
+  --water-soft: #1b2a38;
+
+  --danger: #f2958b;
+  --danger-soft: #3a1e1c;
+  --warn: #e9b95c;
+  --warn-soft: #382b14;
+  --ok: #84b8e6;
+  --ok-soft: #1b2a38;
+
+  --heat-0: #221c2b;
+  --heat-1: #33274a;
+  --heat-2: #4a3470;
+  --heat-3: #644595;
+  --heat-4: #8360bd;
+  --heat-5: #a684df;
+  --heat-6: #cdb4f6;
+
+  --shadow-float: 0 14px 38px -14px rgba(0, 0, 0, 0.78), 0 2px 6px rgba(0, 0, 0, 0.4);
+  --shadow-card: none;
+}
